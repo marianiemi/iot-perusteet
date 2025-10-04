@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; margin: 0; background: #0b1020; color: #e8eaf6; }
+header, footer { padding: 16px 24px; background: #121735; }
+h1, h2 { margin: 0 0 8px; }
+main { padding: 16px 24px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.card { background: #141a3a; border: 1px solid #1e2650; border-radius: 12px; padding: 16px; min-height: 100px; }
+
+.chart-block { margin-top: 24px; background: #141a3a; border: 1px solid #1e2650; border-radius: 12px; padding: 16px; }
+#latest { font-size: 18px; line-height: 1.4; }
+
+ul { padding-left: 18px; }
+a { color: #90caf9; }

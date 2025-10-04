@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IoT Dashboard</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>IoT Dashboard</h1>
+    <p>Laite → Backend → Frontend</p>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card">
+        <h2>Viimeisin lukema</h2>
+        <div id="latest">—</div>
+      </div>
+      <div class="card">
+        <h2>Laitteet</h2>
+        <ul id="devices"></ul>
+      </div>
+    </section>
+
+    <section class="chart-block">
+      <h2>Lämpötila (°C) ja Kosteus (%RH)</h2>
+      <canvas id="chart"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <small>IoT perusteet • Reaaliaikainen päivittyminen WebSocketin kautta</small>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

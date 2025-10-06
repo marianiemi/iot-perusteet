@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Maria Niemi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-pi-pico-w",
+      "id": "pico",
+      "top": 0,
+      "left": 0,
+      "attrs": { "env": "micropython-20241129-v1.24.1" }
+    },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -95.7, "left": 225, "attrs": {} }
+  ],
+  "connections": [
+    [ "dht1:VCC", "pico:3V3", "red", [ "v0" ] ],
+    [ "dht1:SDA", "pico:GP15", "green", [ "v192", "h-243.45" ] ],
+    [ "dht1:GND", "pico:GND.7", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
